@@ -1,16 +1,66 @@
-# React + Vite
+# Next Admin Panel
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React admin dashboard built with **React 19**, **Vite 8**, **Tailwind CSS v4**, **Recharts**, **Highcharts**, and **React Three Fiber**, structured with modular layouts, pages, and REST API service integrations.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
 
-## React Compiler
+- **Core:** React 19, Vite 8, React Router DOM v7
+- **Styling & Icons:** Tailwind CSS v4 (`@tailwindcss/vite`), Lucide React
+- **Data Visualization & 3D:** Recharts, Highcharts (`highcharts-react-official`), Three.js (`@react-three/fiber`, `@react-three/drei`)
+- **HTTP & Notifications:** Axios, React Hot Toast
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+Next_adminpanel/
+├── public/               # Static public assets
+├── src/
+│   ├── assets/           # Images and media assets
+│   ├── components/       # Reusable UI components
+│   ├── layouts/          # Dashboard layout wrappers
+│   ├── pages/            # Admin dashboard views and pages
+│   ├── services/         # API integration layer (Axios)
+│   ├── App.jsx           # Root application component & routing
+│   └── main.jsx          # Entry point
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## 🚀 Local Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/vivek-chaurasiya01/Next_adminpanel.git
+   cd Next_adminpanel
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Available Scripts**
+   - `npm run dev` — Start Vite development server
+   - `npm run build` — Build for production
+   - `npm run lint` — Run ESLint checks
+   - `npm run preview` — Preview production build locally
+
+---
+
+## 👤 Author
+
+**Vivek Chaurasiya**
+- GitHub: [@vivek-chaurasiya01](https://github.com/vivek-chaurasiya01)
+- LinkedIn: [vivek-chaurasiya-dev](https://www.linkedin.com/in/vivek-chaurasiya-dev/)
